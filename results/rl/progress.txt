@@ -1,0 +1,213 @@
+[    0.0 min] config {"mode": "full", "policy": "csebuetnlp/mT5_multilingual_XLSum", "scorer": "xlm-roberta-base", "out": "/kaggle/working/rl_out", "data": "/tmp/xlsum", "max_src_tokens": 512, "max_new_tokens": 84, "k": 4, "batch_articles": 4, "accum": 2, "lr": 1e-05, "kl_beta": 0.05, "temperature": 1.0, "word_cap": 28, "min_words": 8, "len_coef": 0.5, "rep_coef": 0.5, "train_hours": 8.5, "max_updates": 100000, "eval_every": 150, "val_n": 200, "test_limit": 0, "eval_batch": 16, "beams": 4, "seed": 0, "tiny_policy": 0, "dummy_scorer": 0}
+[    0.0 min] downloading XL-Sum Bangla
+[    0.2 min] {'train': 8102, 'val': 1012, 'test': 1012} articles per split
+[    0.6 min] GPUs: 2 (Tesla T4, Tesla T4); policy on cuda:0, reference + scorer on cuda:1
+[    2.4 min] validation before RL: BERTScore F1 0.8805, words 14.8, within cap 100%
+[    5.0 min] update 10: reward 0.8776, F1 0.8879, words 17.0, KL 0.0213, 15.44 s/update, GPU0 peak 8.6 GB
+[    7.5 min] update 20: reward 0.8907, F1 0.8941, words 18.5, KL 0.1039, 15.46 s/update, GPU0 peak 8.6 GB
+[   10.0 min] update 30: reward 0.8898, F1 0.8904, words 17.5, KL 0.1214, 14.32 s/update, GPU0 peak 8.6 GB
+[   12.5 min] update 40: reward 0.8618, F1 0.8749, words 20.2, KL 0.1528, 15.96 s/update, GPU0 peak 8.6 GB
+[   15.0 min] update 50: reward 0.8483, F1 0.8661, words 20.8, KL 0.1365, 15.89 s/update, GPU0 peak 8.6 GB
+[   17.5 min] update 60: reward 0.8881, F1 0.8881, words 14.9, KL 0.2133, 13.33 s/update, GPU0 peak 8.6 GB
+[   19.9 min] update 70: reward 0.8910, F1 0.8910, words 18.8, KL 0.2592, 15.57 s/update, GPU0 peak 8.6 GB
+[   22.4 min] update 80: reward 0.8844, F1 0.8902, words 13.7, KL 0.2502, 12.87 s/update, GPU0 peak 8.6 GB
+[   24.8 min] update 90: reward 0.8890, F1 0.8935, words 18.1, KL 0.2186, 14.25 s/update, GPU0 peak 8.6 GB
+[   27.3 min] update 100: reward 0.8848, F1 0.8848, words 17.6, KL 0.1927, 13.79 s/update, GPU0 peak 8.6 GB
+[   29.7 min] update 110: reward 0.8703, F1 0.8840, words 15.2, KL 0.3030, 14.04 s/update, GPU0 peak 8.6 GB
+[   32.2 min] update 120: reward 0.8864, F1 0.8909, words 19.4, KL 0.2816, 14.99 s/update, GPU0 peak 8.6 GB
+[   34.7 min] update 130: reward 0.8989, F1 0.9020, words 16.0, KL 0.4167, 14.7 s/update, GPU0 peak 8.6 GB
+[   37.1 min] update 140: reward 0.8901, F1 0.8906, words 15.7, KL 0.4481, 14.44 s/update, GPU0 peak 8.6 GB
+[   39.6 min] update 150: reward 0.8790, F1 0.8790, words 16.0, KL 0.4647, 15.1 s/update, GPU0 peak 8.6 GB
+[   41.1 min] validation @ 150: BERTScore F1 0.8816, words 13.8, within cap 100%  <- new best
+[   43.5 min] update 160: reward 0.8907, F1 0.8907, words 16.5, KL 0.3593, 14.35 s/update, GPU0 peak 8.6 GB
+[   46.0 min] update 170: reward 0.8749, F1 0.8760, words 16.9, KL 0.5818, 15.34 s/update, GPU0 peak 8.6 GB
+[   48.4 min] update 180: reward 0.8832, F1 0.8871, words 17.9, KL 0.4112, 13.97 s/update, GPU0 peak 8.6 GB
+[   50.8 min] update 190: reward 0.9005, F1 0.9010, words 16.8, KL 0.5694, 14.19 s/update, GPU0 peak 8.6 GB
+[   53.3 min] update 200: reward 0.8606, F1 0.8692, words 16.7, KL 0.6656, 14.84 s/update, GPU0 peak 8.6 GB
+[   55.7 min] update 210: reward 0.8821, F1 0.8840, words 17.6, KL 0.4301, 14.04 s/update, GPU0 peak 8.6 GB
+[   58.2 min] update 220: reward 0.8892, F1 0.8892, words 15.1, KL 0.7193, 14.02 s/update, GPU0 peak 8.6 GB
+[   60.7 min] update 230: reward 0.8959, F1 0.8959, words 16.2, KL 1.1436, 15.27 s/update, GPU0 peak 8.6 GB
+[   63.1 min] update 240: reward 0.8935, F1 0.8957, words 15.9, KL 0.8726, 14.77 s/update, GPU0 peak 8.6 GB
+[   65.5 min] update 250: reward 0.8940, F1 0.8940, words 19.2, KL 0.8000, 14.88 s/update, GPU0 peak 8.6 GB
+[   68.0 min] update 260: reward 0.9069, F1 0.9097, words 18.0, KL 1.3046, 16.72 s/update, GPU0 peak 8.6 GB
+[   70.4 min] update 270: reward 0.8805, F1 0.8810, words 16.2, KL 2.3611, 15.44 s/update, GPU0 peak 8.6 GB
+[   72.8 min] update 280: reward 0.8696, F1 0.8751, words 17.1, KL 2.5726, 15.3 s/update, GPU0 peak 8.6 GB
+[   75.3 min] update 290: reward 0.8821, F1 0.8883, words 19.8, KL 2.5014, 15.34 s/update, GPU0 peak 8.6 GB
+[   77.7 min] update 300: reward 0.8871, F1 0.8871, words 17.3, KL 3.0457, 13.8 s/update, GPU0 peak 8.6 GB
+[   79.1 min] validation @ 300: BERTScore F1 0.8839, words 13.6, within cap 100%  <- new best
+[   81.6 min] update 310: reward 0.8790, F1 0.8982, words 15.4, KL 3.8830, 14.89 s/update, GPU0 peak 8.6 GB
+[   84.0 min] update 320: reward 0.8728, F1 0.8767, words 17.8, KL 3.1750, 14.57 s/update, GPU0 peak 8.6 GB
+[   86.4 min] update 330: reward 0.8922, F1 0.8922, words 17.6, KL 3.4404, 14.66 s/update, GPU0 peak 8.6 GB
+[   88.9 min] update 340: reward 0.8872, F1 0.8872, words 16.5, KL 3.3398, 14.49 s/update, GPU0 peak 8.6 GB
+[   91.3 min] update 350: reward 0.8975, F1 0.8975, words 18.9, KL 3.7486, 14.97 s/update, GPU0 peak 8.6 GB
+[   93.8 min] update 360: reward 0.8730, F1 0.8741, words 18.0, KL 3.2142, 15.18 s/update, GPU0 peak 8.6 GB
+[   96.2 min] update 370: reward 0.8921, F1 0.8937, words 18.2, KL 3.4812, 14.82 s/update, GPU0 peak 8.6 GB
+[   98.7 min] update 380: reward 0.9036, F1 0.9036, words 15.4, KL 4.5236, 13.94 s/update, GPU0 peak 8.6 GB
+[  101.1 min] update 390: reward 0.8948, F1 0.8948, words 17.3, KL 3.9928, 13.94 s/update, GPU0 peak 8.6 GB
+[  103.6 min] update 400: reward 0.8790, F1 0.8790, words 17.0, KL 2.9474, 13.97 s/update, GPU0 peak 8.6 GB
+[  106.0 min] update 410: reward 0.8655, F1 0.8694, words 17.5, KL 4.1935, 14.25 s/update, GPU0 peak 8.6 GB
+[  108.5 min] update 420: reward 0.8974, F1 0.8974, words 15.3, KL 4.3727, 14.28 s/update, GPU0 peak 8.6 GB
+[  110.9 min] update 430: reward 0.8955, F1 0.8955, words 16.9, KL 4.5350, 14.99 s/update, GPU0 peak 8.6 GB
+[  113.3 min] update 440: reward 0.8861, F1 0.8861, words 14.2, KL 4.2805, 13.1 s/update, GPU0 peak 8.6 GB
+[  115.8 min] update 450: reward 0.8690, F1 0.8690, words 15.7, KL 4.3144, 13.7 s/update, GPU0 peak 8.6 GB
+[  117.2 min] validation @ 450: BERTScore F1 0.8838, words 13.4, within cap 100%
+[  119.6 min] update 460: reward 0.8795, F1 0.8795, words 16.8, KL 3.7541, 14.0 s/update, GPU0 peak 8.6 GB
+[  122.0 min] update 470: reward 0.8813, F1 0.8818, words 16.5, KL 5.5496, 15.68 s/update, GPU0 peak 8.6 GB
+[  124.4 min] update 480: reward 0.8759, F1 0.8787, words 18.6, KL 4.2764, 15.23 s/update, GPU0 peak 8.6 GB
+[  126.8 min] update 490: reward 0.8848, F1 0.8867, words 16.0, KL 4.3407, 14.95 s/update, GPU0 peak 8.6 GB
+[  129.3 min] update 500: reward 0.8731, F1 0.8829, words 15.2, KL 3.3085, 13.98 s/update, GPU0 peak 8.6 GB
+[  131.8 min] update 510: reward 0.8867, F1 0.8903, words 17.5, KL 4.2840, 15.77 s/update, GPU0 peak 8.6 GB
+[  134.2 min] update 520: reward 0.8740, F1 0.8868, words 18.1, KL 5.0490, 15.9 s/update, GPU0 peak 8.6 GB
+[  136.7 min] update 530: reward 0.8919, F1 0.8947, words 17.6, KL 4.6668, 15.51 s/update, GPU0 peak 8.6 GB
+[  139.1 min] update 540: reward 0.8698, F1 0.8751, words 16.3, KL 3.9982, 14.13 s/update, GPU0 peak 8.6 GB
+[  141.6 min] update 550: reward 0.8853, F1 0.8869, words 18.3, KL 4.2431, 15.86 s/update, GPU0 peak 8.6 GB
+[  144.2 min] update 560: reward 0.8855, F1 0.8894, words 15.6, KL 3.9961, 14.84 s/update, GPU0 peak 8.6 GB
+[  146.7 min] update 570: reward 0.8842, F1 0.8901, words 15.2, KL 4.5669, 14.68 s/update, GPU0 peak 8.6 GB
+[  149.1 min] update 580: reward 0.8820, F1 0.8898, words 19.4, KL 4.5886, 16.28 s/update, GPU0 peak 8.6 GB
+[  151.6 min] update 590: reward 0.8784, F1 0.8807, words 18.1, KL 5.3794, 15.71 s/update, GPU0 peak 8.6 GB
+[  154.0 min] update 600: reward 0.8824, F1 0.8830, words 19.1, KL 4.1096, 15.82 s/update, GPU0 peak 8.6 GB
+[  155.5 min] validation @ 600: BERTScore F1 0.8838, words 13.7, within cap 100%
+[  158.0 min] update 610: reward 0.8806, F1 0.8859, words 17.7, KL 5.1150, 15.68 s/update, GPU0 peak 8.6 GB
+[  160.5 min] update 620: reward 0.8839, F1 0.8839, words 14.9, KL 4.4162, 14.47 s/update, GPU0 peak 8.6 GB
+[  163.0 min] update 630: reward 0.8743, F1 0.8799, words 18.8, KL 4.9582, 15.75 s/update, GPU0 peak 8.6 GB
+[  165.5 min] update 640: reward 0.8883, F1 0.8883, words 15.1, KL 2.9735, 13.28 s/update, GPU0 peak 8.6 GB
+[  167.9 min] update 650: reward 0.8720, F1 0.8740, words 19.0, KL 3.8219, 15.35 s/update, GPU0 peak 8.6 GB
+[  170.4 min] update 660: reward 0.8789, F1 0.8789, words 17.1, KL 2.5339, 13.28 s/update, GPU0 peak 8.6 GB
+[  172.8 min] update 670: reward 0.8980, F1 0.9019, words 18.8, KL 3.7528, 14.98 s/update, GPU0 peak 8.6 GB
+[  175.2 min] update 680: reward 0.8830, F1 0.8830, words 17.6, KL 4.0372, 14.49 s/update, GPU0 peak 8.6 GB
+[  177.6 min] update 690: reward 0.8676, F1 0.8676, words 18.2, KL 3.3874, 13.66 s/update, GPU0 peak 8.6 GB
+[  180.1 min] update 700: reward 0.8727, F1 0.8732, words 15.1, KL 3.7848, 14.69 s/update, GPU0 peak 8.6 GB
+[  182.5 min] update 710: reward 0.8822, F1 0.8889, words 16.6, KL 4.4992, 14.89 s/update, GPU0 peak 8.6 GB
+[  184.9 min] update 720: reward 0.8727, F1 0.8738, words 19.3, KL 2.9650, 14.65 s/update, GPU0 peak 8.6 GB
+[  187.3 min] update 730: reward 0.8892, F1 0.8931, words 17.8, KL 3.1985, 14.49 s/update, GPU0 peak 8.6 GB
+[  189.8 min] update 740: reward 0.8668, F1 0.8727, words 18.0, KL 2.2024, 14.63 s/update, GPU0 peak 8.6 GB
+[  192.3 min] update 750: reward 0.8938, F1 0.8938, words 17.4, KL 2.1931, 14.41 s/update, GPU0 peak 8.6 GB
+[  193.7 min] validation @ 750: BERTScore F1 0.8836, words 13.6, within cap 100%
+[  196.2 min] update 760: reward 0.8870, F1 0.8898, words 16.9, KL 4.3814, 14.97 s/update, GPU0 peak 8.6 GB
+[  198.7 min] update 770: reward 0.8830, F1 0.8864, words 18.7, KL 3.4622, 15.73 s/update, GPU0 peak 8.6 GB
+[  201.2 min] update 780: reward 0.8891, F1 0.8958, words 18.6, KL 3.4571, 15.33 s/update, GPU0 peak 8.6 GB
+[  203.7 min] update 790: reward 0.8831, F1 0.8865, words 15.6, KL 6.2449, 16.75 s/update, GPU0 peak 8.6 GB
+[  206.2 min] update 800: reward 0.8757, F1 0.8802, words 17.5, KL 5.3981, 15.85 s/update, GPU0 peak 8.6 GB
+[  208.6 min] update 810: reward 0.8949, F1 0.9016, words 18.9, KL 5.4260, 15.63 s/update, GPU0 peak 8.6 GB
+[  211.1 min] update 820: reward 0.8587, F1 0.8598, words 16.7, KL 4.2905, 14.57 s/update, GPU0 peak 8.6 GB
+[  213.5 min] update 830: reward 0.8942, F1 0.8942, words 18.4, KL 4.2631, 15.92 s/update, GPU0 peak 8.6 GB
+[  216.0 min] update 840: reward 0.8874, F1 0.8952, words 18.8, KL 4.8629, 15.98 s/update, GPU0 peak 8.6 GB
+[  218.5 min] update 850: reward 0.8950, F1 0.8950, words 15.7, KL 5.3946, 14.94 s/update, GPU0 peak 8.6 GB
+[  221.0 min] update 860: reward 0.8835, F1 0.8835, words 16.0, KL 3.7606, 14.34 s/update, GPU0 peak 8.6 GB
+[  223.4 min] update 870: reward 0.9046, F1 0.9046, words 13.9, KL 4.6197, 14.03 s/update, GPU0 peak 8.6 GB
+[  225.9 min] update 880: reward 0.8790, F1 0.8815, words 14.4, KL 5.8248, 15.33 s/update, GPU0 peak 8.6 GB
+[  228.4 min] update 890: reward 0.8911, F1 0.8933, words 20.2, KL 4.1521, 15.62 s/update, GPU0 peak 8.6 GB
+[  230.8 min] update 900: reward 0.8927, F1 0.9021, words 19.8, KL 4.7660, 16.5 s/update, GPU0 peak 8.6 GB
+[  232.3 min] validation @ 900: BERTScore F1 0.8841, words 13.3, within cap 100%  <- new best
+[  234.7 min] update 910: reward 0.8862, F1 0.8862, words 16.3, KL 5.3575, 14.96 s/update, GPU0 peak 8.6 GB
+[  237.3 min] update 920: reward 0.8730, F1 0.8817, words 18.2, KL 3.7685, 14.88 s/update, GPU0 peak 8.6 GB
+[  239.7 min] update 930: reward 0.8710, F1 0.8788, words 18.1, KL 4.2382, 14.32 s/update, GPU0 peak 8.6 GB
+[  242.2 min] update 940: reward 0.8748, F1 0.8798, words 20.0, KL 4.9069, 15.77 s/update, GPU0 peak 8.6 GB
+[  244.7 min] update 950: reward 0.8609, F1 0.8732, words 18.2, KL 4.3515, 15.2 s/update, GPU0 peak 8.6 GB
+[  247.3 min] update 960: reward 0.8582, F1 0.8744, words 18.8, KL 4.3755, 15.79 s/update, GPU0 peak 8.6 GB
+[  249.8 min] update 970: reward 0.8697, F1 0.8697, words 16.0, KL 3.1413, 13.37 s/update, GPU0 peak 8.6 GB
+[  252.3 min] update 980: reward 0.8964, F1 0.8964, words 18.1, KL 4.0729, 15.02 s/update, GPU0 peak 8.6 GB
+[  254.9 min] update 990: reward 0.8858, F1 0.8881, words 19.5, KL 4.0516, 15.9 s/update, GPU0 peak 8.6 GB
+[  257.4 min] update 1000: reward 0.9016, F1 0.9021, words 19.3, KL 4.3133, 16.17 s/update, GPU0 peak 8.6 GB
+[  259.9 min] update 1010: reward 0.8890, F1 0.8890, words 18.1, KL 4.1696, 14.6 s/update, GPU0 peak 8.6 GB
+[  262.5 min] update 1020: reward 0.8814, F1 0.8915, words 17.5, KL 5.6840, 16.34 s/update, GPU0 peak 8.6 GB
+[  265.1 min] update 1030: reward 0.8738, F1 0.8875, words 18.5, KL 5.3965, 15.74 s/update, GPU0 peak 8.6 GB
+[  267.7 min] update 1040: reward 0.8683, F1 0.8742, words 18.6, KL 4.6245, 14.95 s/update, GPU0 peak 8.6 GB
+[  270.2 min] update 1050: reward 0.8566, F1 0.8792, words 20.5, KL 10.4196, 15.85 s/update, GPU0 peak 8.6 GB
+[  271.6 min] validation @ 1050: BERTScore F1 0.8839, words 12.9, within cap 100%
+[  274.2 min] update 1060: reward 0.8698, F1 0.8801, words 19.2, KL 4.8458, 15.69 s/update, GPU0 peak 8.6 GB
+[  276.8 min] update 1070: reward 0.8857, F1 0.8885, words 19.6, KL 4.3754, 15.69 s/update, GPU0 peak 8.6 GB
+[  279.4 min] update 1080: reward 0.8578, F1 0.8651, words 21.7, KL 4.2595, 15.28 s/update, GPU0 peak 8.6 GB
+[  282.0 min] update 1090: reward 0.8659, F1 0.8687, words 19.6, KL 5.0854, 15.26 s/update, GPU0 peak 8.6 GB
+[  284.6 min] update 1100: reward 0.8478, F1 0.8634, words 20.7, KL 7.9725, 15.36 s/update, GPU0 peak 8.6 GB
+[  287.1 min] update 1110: reward 0.8628, F1 0.8673, words 19.8, KL 4.1972, 14.94 s/update, GPU0 peak 8.6 GB
+[  289.7 min] update 1120: reward 0.8570, F1 0.8670, words 21.2, KL 4.6644, 15.42 s/update, GPU0 peak 8.6 GB
+[  292.3 min] update 1130: reward 0.8538, F1 0.8560, words 19.2, KL 3.8935, 14.67 s/update, GPU0 peak 8.6 GB
+[  294.8 min] update 1140: reward 0.8488, F1 0.8628, words 20.4, KL 4.7202, 15.78 s/update, GPU0 peak 8.6 GB
+[  297.3 min] update 1150: reward 0.8639, F1 0.8639, words 17.1, KL 4.8490, 14.29 s/update, GPU0 peak 8.6 GB
+[  299.9 min] update 1160: reward 0.8663, F1 0.8663, words 19.6, KL 4.2645, 15.61 s/update, GPU0 peak 8.6 GB
+[  302.5 min] update 1170: reward 0.8238, F1 0.8405, words 22.0, KL 4.2882, 15.79 s/update, GPU0 peak 8.6 GB
+[  305.0 min] update 1180: reward 0.8541, F1 0.8583, words 19.7, KL 5.3925, 15.74 s/update, GPU0 peak 8.6 GB
+[  307.6 min] update 1190: reward 0.8553, F1 0.8559, words 21.4, KL 4.3836, 15.81 s/update, GPU0 peak 8.6 GB
+[  310.3 min] update 1200: reward 0.8533, F1 0.8606, words 21.2, KL 5.1241, 15.77 s/update, GPU0 peak 8.6 GB
+[  311.7 min] validation @ 1200: BERTScore F1 0.8833, words 12.7, within cap 100%
+[  314.3 min] update 1210: reward 0.8481, F1 0.8560, words 20.4, KL 5.2402, 15.73 s/update, GPU0 peak 8.6 GB
+[  316.9 min] update 1220: reward 0.8617, F1 0.8637, words 19.0, KL 5.5715, 15.66 s/update, GPU0 peak 8.6 GB
+[  319.5 min] update 1230: reward 0.8478, F1 0.8528, words 20.3, KL 5.0434, 15.3 s/update, GPU0 peak 8.6 GB
+[  322.2 min] update 1240: reward 0.8456, F1 0.8495, words 17.3, KL 5.6746, 14.89 s/update, GPU0 peak 8.6 GB
+[  324.8 min] update 1250: reward 0.8442, F1 0.8492, words 20.6, KL 4.8685, 15.72 s/update, GPU0 peak 8.6 GB
+[  327.5 min] update 1260: reward 0.8636, F1 0.8636, words 20.7, KL 4.7813, 15.84 s/update, GPU0 peak 8.6 GB
+[  330.1 min] update 1270: reward 0.8605, F1 0.8686, words 21.2, KL 4.8950, 16.05 s/update, GPU0 peak 8.6 GB
+[  332.8 min] update 1280: reward 0.8561, F1 0.8561, words 20.9, KL 4.6056, 15.55 s/update, GPU0 peak 8.6 GB
+[  335.4 min] update 1290: reward 0.8688, F1 0.8704, words 18.5, KL 5.6411, 16.22 s/update, GPU0 peak 8.6 GB
+[  338.1 min] update 1300: reward 0.8723, F1 0.8751, words 17.8, KL 5.8647, 15.73 s/update, GPU0 peak 8.6 GB
+[  340.7 min] update 1310: reward 0.8154, F1 0.8360, words 25.0, KL 4.0520, 16.2 s/update, GPU0 peak 8.6 GB
+[  343.4 min] update 1320: reward 0.8622, F1 0.8638, words 19.9, KL 5.6693, 16.56 s/update, GPU0 peak 8.6 GB
+[  346.0 min] update 1330: reward 0.8480, F1 0.8525, words 18.6, KL 6.1564, 15.77 s/update, GPU0 peak 8.6 GB
+[  348.7 min] update 1340: reward 0.8478, F1 0.8515, words 18.2, KL 5.1139, 15.75 s/update, GPU0 peak 8.6 GB
+[  351.3 min] update 1350: reward 0.8600, F1 0.8605, words 18.6, KL 5.9062, 15.8 s/update, GPU0 peak 8.6 GB
+[  352.7 min] validation @ 1350: BERTScore F1 0.8822, words 13.0, within cap 100%
+[  355.4 min] update 1360: reward 0.8590, F1 0.8618, words 19.9, KL 5.2557, 15.66 s/update, GPU0 peak 8.6 GB
+[  358.0 min] update 1370: reward 0.8150, F1 0.8362, words 22.0, KL 4.2531, 16.21 s/update, GPU0 peak 8.6 GB
+[  360.7 min] update 1380: reward 0.8301, F1 0.8329, words 21.8, KL 5.0440, 15.79 s/update, GPU0 peak 8.6 GB
+[  363.3 min] update 1390: reward 0.8562, F1 0.8637, words 16.7, KL 6.0359, 15.8 s/update, GPU0 peak 8.6 GB
+[  366.0 min] update 1400: reward 0.8401, F1 0.8471, words 20.7, KL 4.9327, 15.77 s/update, GPU0 peak 8.6 GB
+[  368.6 min] update 1410: reward 0.8598, F1 0.8679, words 19.7, KL 5.3614, 16.2 s/update, GPU0 peak 8.6 GB
+[  371.3 min] update 1420: reward 0.8536, F1 0.8547, words 18.6, KL 5.3942, 15.7 s/update, GPU0 peak 8.6 GB
+[  373.9 min] update 1430: reward 0.8511, F1 0.8516, words 21.5, KL 4.8164, 15.69 s/update, GPU0 peak 8.6 GB
+[  376.6 min] update 1440: reward 0.8412, F1 0.8540, words 22.2, KL 3.9060, 15.84 s/update, GPU0 peak 8.6 GB
+[  379.3 min] update 1450: reward 0.8571, F1 0.8588, words 20.2, KL 4.6950, 15.72 s/update, GPU0 peak 8.6 GB
+[  381.9 min] update 1460: reward 0.8430, F1 0.8614, words 18.7, KL 5.8430, 15.77 s/update, GPU0 peak 8.6 GB
+[  384.6 min] update 1470: reward 0.8517, F1 0.8640, words 23.0, KL 4.3233, 16.24 s/update, GPU0 peak 8.6 GB
+[  387.2 min] update 1480: reward 0.8388, F1 0.8514, words 20.8, KL 4.5629, 16.16 s/update, GPU0 peak 8.6 GB
+[  389.9 min] update 1490: reward 0.8464, F1 0.8506, words 19.9, KL 4.8348, 15.77 s/update, GPU0 peak 8.6 GB
+[  392.5 min] update 1500: reward 0.8788, F1 0.8804, words 19.0, KL 5.0654, 15.83 s/update, GPU0 peak 8.6 GB
+[  394.0 min] validation @ 1500: BERTScore F1 0.8825, words 13.2, within cap 100%
+[  396.6 min] update 1510: reward 0.8502, F1 0.8569, words 18.3, KL 5.1067, 16.23 s/update, GPU0 peak 8.6 GB
+[  399.3 min] update 1520: reward 0.8479, F1 0.8485, words 19.9, KL 4.4695, 15.83 s/update, GPU0 peak 8.6 GB
+[  401.9 min] update 1530: reward 0.8673, F1 0.8684, words 17.9, KL 5.3180, 16.18 s/update, GPU0 peak 8.6 GB
+[  404.6 min] update 1540: reward 0.8582, F1 0.8610, words 20.2, KL 4.5703, 15.78 s/update, GPU0 peak 8.6 GB
+[  407.3 min] update 1550: reward 0.8533, F1 0.8578, words 19.0, KL 4.6942, 16.23 s/update, GPU0 peak 8.6 GB
+[  409.9 min] update 1560: reward 0.8412, F1 0.8470, words 18.5, KL 6.0764, 15.78 s/update, GPU0 peak 8.6 GB
+[  412.6 min] update 1570: reward 0.8507, F1 0.8557, words 18.0, KL 6.1109, 16.24 s/update, GPU0 peak 8.6 GB
+[  415.3 min] update 1580: reward 0.8547, F1 0.8619, words 19.4, KL 5.2091, 15.79 s/update, GPU0 peak 8.6 GB
+[  417.9 min] update 1590: reward 0.8415, F1 0.8540, words 20.7, KL 4.1389, 16.21 s/update, GPU0 peak 8.6 GB
+[  420.6 min] update 1600: reward 0.8375, F1 0.8529, words 20.4, KL 4.9160, 16.23 s/update, GPU0 peak 8.6 GB
+[  423.3 min] update 1610: reward 0.8473, F1 0.8556, words 18.5, KL 4.8103, 15.82 s/update, GPU0 peak 8.6 GB
+[  425.9 min] update 1620: reward 0.8539, F1 0.8634, words 19.5, KL 5.0244, 15.8 s/update, GPU0 peak 8.6 GB
+[  428.6 min] update 1630: reward 0.8619, F1 0.8624, words 17.9, KL 5.0680, 15.79 s/update, GPU0 peak 8.6 GB
+[  431.3 min] update 1640: reward 0.8497, F1 0.8558, words 19.0, KL 4.8461, 15.9 s/update, GPU0 peak 8.6 GB
+[  433.9 min] update 1650: reward 0.8457, F1 0.8532, words 19.8, KL 4.6016, 15.81 s/update, GPU0 peak 8.6 GB
+[  435.3 min] validation @ 1650: BERTScore F1 0.8828, words 13.0, within cap 100%
+[  438.0 min] update 1660: reward 0.8404, F1 0.8524, words 19.2, KL 5.1143, 16.31 s/update, GPU0 peak 8.6 GB
+[  440.7 min] update 1670: reward 0.8626, F1 0.8666, words 19.1, KL 5.8270, 16.23 s/update, GPU0 peak 8.6 GB
+[  443.3 min] update 1680: reward 0.8273, F1 0.8434, words 21.3, KL 4.4280, 15.85 s/update, GPU0 peak 8.6 GB
+[  446.0 min] update 1690: reward 0.8298, F1 0.8390, words 19.8, KL 4.6993, 15.82 s/update, GPU0 peak 8.6 GB
+[  448.6 min] update 1700: reward 0.8238, F1 0.8511, words 21.4, KL 5.2504, 16.2 s/update, GPU0 peak 8.6 GB
+[  451.3 min] update 1710: reward 0.8577, F1 0.8644, words 21.2, KL 4.3414, 15.83 s/update, GPU0 peak 8.6 GB
+[  453.9 min] update 1720: reward 0.8539, F1 0.8544, words 21.1, KL 4.0940, 15.81 s/update, GPU0 peak 8.6 GB
+[  456.6 min] update 1730: reward 0.8541, F1 0.8591, words 19.5, KL 5.2021, 15.81 s/update, GPU0 peak 8.6 GB
+[  459.2 min] update 1740: reward 0.8138, F1 0.8238, words 22.6, KL 4.5247, 16.27 s/update, GPU0 peak 8.6 GB
+[  461.9 min] update 1750: reward 0.8442, F1 0.8520, words 20.7, KL 4.9556, 16.08 s/update, GPU0 peak 8.6 GB
+[  464.6 min] update 1760: reward 0.8666, F1 0.8672, words 20.3, KL 5.0584, 16.63 s/update, GPU0 peak 8.6 GB
+[  467.2 min] update 1770: reward 0.8596, F1 0.8596, words 17.8, KL 5.1758, 15.79 s/update, GPU0 peak 8.6 GB
+[  469.9 min] update 1780: reward 0.8323, F1 0.8482, words 22.2, KL 3.6274, 15.92 s/update, GPU0 peak 8.6 GB
+[  472.6 min] update 1790: reward 0.8675, F1 0.8697, words 21.1, KL 3.8785, 15.7 s/update, GPU0 peak 8.6 GB
+[  475.2 min] update 1800: reward 0.8475, F1 0.8553, words 19.7, KL 4.8017, 15.77 s/update, GPU0 peak 8.6 GB
+[  476.6 min] validation @ 1800: BERTScore F1 0.8814, words 13.0, within cap 100%
+[  479.3 min] update 1810: reward 0.8475, F1 0.8559, words 20.8, KL 3.9807, 15.71 s/update, GPU0 peak 8.6 GB
+[  481.9 min] update 1820: reward 0.8593, F1 0.8621, words 21.1, KL 4.1766, 15.81 s/update, GPU0 peak 8.6 GB
+[  484.6 min] update 1830: reward 0.8424, F1 0.8463, words 20.2, KL 4.2131, 15.74 s/update, GPU0 peak 8.6 GB
+[  487.3 min] update 1840: reward 0.8459, F1 0.8464, words 20.0, KL 3.8629, 15.87 s/update, GPU0 peak 8.6 GB
+[  489.9 min] update 1850: reward 0.8429, F1 0.8526, words 20.5, KL 4.6805, 15.73 s/update, GPU0 peak 8.6 GB
+[  492.6 min] update 1860: reward 0.8443, F1 0.8639, words 21.5, KL 3.9867, 16.29 s/update, GPU0 peak 8.6 GB
+[  495.3 min] update 1870: reward 0.8419, F1 0.8491, words 20.6, KL 4.2366, 15.74 s/update, GPU0 peak 8.6 GB
+[  497.9 min] update 1880: reward 0.8588, F1 0.8588, words 19.2, KL 4.7845, 15.76 s/update, GPU0 peak 8.6 GB
+[  500.6 min] update 1890: reward 0.8443, F1 0.8513, words 20.0, KL 5.7794, 15.85 s/update, GPU0 peak 8.6 GB
+[  503.3 min] update 1900: reward 0.8364, F1 0.8448, words 22.3, KL 3.2323, 16.32 s/update, GPU0 peak 8.6 GB
+[  505.9 min] update 1910: reward 0.8634, F1 0.8667, words 20.3, KL 4.6755, 15.8 s/update, GPU0 peak 8.6 GB
+[  508.6 min] update 1920: reward 0.8635, F1 0.8680, words 17.7, KL 4.6554, 15.45 s/update, GPU0 peak 8.6 GB
+[  510.2 min] training stopped after 1926 updates; best validation F1 0.8841 at update 900
+[  512.5 min] main150 (n=150): BERTScore F1 0.8814 -> 0.8831 (diff +0.0017, 95% CI [-0.0006, +0.0039], p=0.08242184500552585); ROUGE-L 0.4103 -> 0.4123; words 14.7 -> 12.8
+[  527.2 min] test (n=1012): BERTScore F1 0.8794 -> 0.8816 (diff +0.0022, 95% CI [+0.0013, +0.0030], p=1.906597365463488e-07); ROUGE-L 0.4009 -> 0.4041; words 14.4 -> 13.0
+[  527.2 min] done; outputs in /kaggle/working/rl_out

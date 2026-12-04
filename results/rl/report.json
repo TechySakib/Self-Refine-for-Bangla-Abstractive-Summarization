@@ -1,0 +1,196 @@
+{
+ "best_update": 900,
+ "val_history": [
+  {
+   "update": 0,
+   "val_f1": 0.8805225750803948,
+   "val_words": 14.83,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 150,
+   "val_f1": 0.8815933704376221,
+   "val_words": 13.77,
+   "val_within_cap": 0.995
+  },
+  {
+   "update": 300,
+   "val_f1": 0.883859069943428,
+   "val_words": 13.62,
+   "val_within_cap": 0.995
+  },
+  {
+   "update": 450,
+   "val_f1": 0.8838361418247223,
+   "val_words": 13.45,
+   "val_within_cap": 0.995
+  },
+  {
+   "update": 600,
+   "val_f1": 0.8837744453549385,
+   "val_words": 13.655,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 750,
+   "val_f1": 0.883628069460392,
+   "val_words": 13.58,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 900,
+   "val_f1": 0.884096993803978,
+   "val_words": 13.285,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 1050,
+   "val_f1": 0.8839399713277817,
+   "val_words": 12.915,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 1200,
+   "val_f1": 0.883312811255455,
+   "val_words": 12.735,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 1350,
+   "val_f1": 0.8821694812178612,
+   "val_words": 12.995,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 1500,
+   "val_f1": 0.8824552220106124,
+   "val_words": 13.16,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 1650,
+   "val_f1": 0.8827812221646308,
+   "val_words": 12.985,
+   "val_within_cap": 1.0
+  },
+  {
+   "update": 1800,
+   "val_f1": 0.8814402377605438,
+   "val_words": 13.01,
+   "val_within_cap": 1.0
+  }
+ ],
+ "config": {
+  "mode": "full",
+  "policy": "csebuetnlp/mT5_multilingual_XLSum",
+  "scorer": "xlm-roberta-base",
+  "out": "/kaggle/working/rl_out",
+  "data": "/tmp/xlsum",
+  "max_src_tokens": 512,
+  "max_new_tokens": 84,
+  "k": 4,
+  "batch_articles": 4,
+  "accum": 2,
+  "lr": 1e-05,
+  "kl_beta": 0.05,
+  "temperature": 1.0,
+  "word_cap": 28,
+  "min_words": 8,
+  "len_coef": 0.5,
+  "rep_coef": 0.5,
+  "train_hours": 8.5,
+  "max_updates": 100000,
+  "eval_every": 150,
+  "val_n": 200,
+  "test_limit": 0,
+  "eval_batch": 16,
+  "beams": 4,
+  "seed": 0,
+  "tiny_policy": 0,
+  "dummy_scorer": 0
+ },
+ "main150": {
+  "start": {
+   "bertscore_p": 0.893783239920934,
+   "bertscore_r": 0.8697720154126485,
+   "bertscore_f1": 0.8814338318506877,
+   "rouge1_f1": 0.5737422756084278,
+   "rouge2_f1": 0.3227411578802388,
+   "rougeL_f1": 0.4102902083203484,
+   "words": 14.726666666666667,
+   "share_within_cap": 0.9933333333333333,
+   "n": 150
+  },
+  "rl": {
+   "bertscore_p": 0.8991423714160919,
+   "bertscore_r": 0.8680186494191487,
+   "bertscore_f1": 0.8831201481819153,
+   "rouge1_f1": 0.5653406683610163,
+   "rouge2_f1": 0.3278864739623943,
+   "rougeL_f1": 0.4122540779783603,
+   "words": 12.793333333333333,
+   "share_within_cap": 1.0,
+   "n": 150
+  },
+  "bertscore_f1_diff": {
+   "mean_diff": 0.0016863163312276204,
+   "ci95": [
+    -0.0005781024197737375,
+    0.0038999538520971934
+   ],
+   "share_improved": 0.5,
+   "wilcoxon_p": 0.08242184500552585
+  },
+  "rougeL_diff": {
+   "mean_diff": 0.00196386965801187,
+   "ci95": [
+    -0.007511735671771896,
+    0.011401972540833716
+   ],
+   "share_improved": 0.4066666666666667,
+   "wilcoxon_p": 0.6408959024324619
+  }
+ },
+ "test": {
+  "start": {
+   "bertscore_p": 0.8901551688612686,
+   "bertscore_r": 0.8693417036250646,
+   "bertscore_f1": 0.8794428091864341,
+   "rouge1_f1": 0.5626931042779976,
+   "rouge2_f1": 0.30897006940797606,
+   "rougeL_f1": 0.4008895229593031,
+   "words": 14.4199604743083,
+   "share_within_cap": 0.991106719367589,
+   "n": 1012
+  },
+  "rl": {
+   "bertscore_p": 0.8950764976235718,
+   "bertscore_r": 0.8688815885146145,
+   "bertscore_f1": 0.8816070248015785,
+   "rouge1_f1": 0.5593630607423066,
+   "rouge2_f1": 0.3157280066961669,
+   "rougeL_f1": 0.40414506962237845,
+   "words": 12.956521739130435,
+   "share_within_cap": 1.0,
+   "n": 1012
+  },
+  "bertscore_f1_diff": {
+   "mean_diff": 0.00216421561514436,
+   "ci95": [
+    0.0013232190839268943,
+    0.003026945388364226
+   ],
+   "share_improved": 0.49407114624505927,
+   "wilcoxon_p": 1.906597365463488e-07
+  },
+  "rougeL_diff": {
+   "mean_diff": 0.0032555466630753626,
+   "ci95": [
+    -0.00044701296181100237,
+    0.0069321310565796535
+   ],
+   "share_improved": 0.43280632411067194,
+   "wilcoxon_p": 0.02608757718052569
+  }
+ }
+}

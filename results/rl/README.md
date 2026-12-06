@@ -30,15 +30,20 @@ it is in that kernel's output (`rl_out/best_model`).
 
 BERTScore F1 difference (RL minus start), paired:
 
-- **Test (n = 1,012):** +0.0022, 95% bootstrap CI [+0.0013, +0.0030], Wilcoxon p = 1.9e-7. Significant.
-- **main150 (n = 150):** +0.0017, 95% CI [-0.0006, +0.0039], p = 0.08. Not significant at this sample size.
+- **Test (n = 1,012):** +0.0022, 95% bootstrap CI [+0.0013, +0.0030], Wilcoxon p = 1.8e-7. Significant.
+- **main150 (n = 150):** +0.0017, 95% CI [-0.0006, +0.0039], p = 0.085. Not significant at this sample size.
+
+Articles whose two summaries are word-for-word identical count as ties. (`report.json` was computed before this
+correction: there, separate BERTScore batches gave some identical pairs differences of about 1e-7, so its Wilcoxon
+p-values are 1.9e-7 and 0.082; means and CIs are unchanged.)
 
 ## Observations
 
 - The gain comes mostly from **precision**: RL summaries are about 1.5 words shorter and leave out loosely related
   details. Recall is flat or slightly lower, and some summaries lose real information.
-- No reward hacking was found: no empty summaries, no repetition, every summary within 28 words. 81% of test
-  summaries differ from the starting model's (500 better, 374 worse, 138 equal on BERTScore F1).
+- No reward hacking was found: no empty summaries, no repetition, every summary within 28 words. 196 of the 1,012
+  test summaries (19%) are identical to the starting model's; of the other 816, 473 scored higher on BERTScore F1
+  and 343 lower.
 - Training became unstable after about 1,000 updates: the training reward fell from about 0.89 to 0.85 and the KL
   to the starting model rose to 4-5. The KL penalty (0.05) was too weak. The reported numbers use the update-900
   checkpoint, selected on validation before the decline.

@@ -1,0 +1,12 @@
+{
+  "final_model_tag": "final_sft_baseref",
+  "base": "Qwen/Qwen3-8B",
+  "adapter": "/kaggle/input/notebooks/saminaislammim/bangla-v395-p1-sft/v395/runs/sft_selected",
+  "selected_refinement": "final_sft_baseref_sr1",
+  "validation_selection_scores": {
+    "final_sft_baseref_draft": 0.5898061416112883,
+    "final_sft_baseref_sr0": 0.5910700890595072,
+    "final_sft_baseref_sr1": 0.595599559212955
+  },
+  "rule": "refinement method frozen on validation before any test refinement"
+}

@@ -1,0 +1,51 @@
+{
+  "p1": {
+    "selected_sft_stage": "sft_step0075",
+    "selected_sft_adapter": "/kaggle/working/v395/runs/sft/ckpt_step0075",
+    "validation_selection_scores": {
+      "sft_step0038": 0.5828710133703942,
+      "sft_step0075": 0.5907682895709224,
+      "sft_step0112": 0.5877379795169188,
+      "sft_step0150": 0.5866763968262771
+    },
+    "zero_shot_validation_score": 0.5828807612090039,
+    "rule": "highest validation selection score (V3.9.4 weights with NLI support); test not used"
+  },
+  "p2": {
+    "best_grpo_stage": "grpo_step0016",
+    "best_grpo_adapter": "/kaggle/working/v395/runs/grpo_selected",
+    "final_model": "grpo",
+    "validation_selection_scores": {
+      "sft_merged": 0.5870116187247149,
+      "grpo_step0016": 0.5894968288666173,
+      "grpo_step0032": 0.5886764750934568,
+      "grpo_step0048": 0.5876580943687437,
+      "grpo_step0064": 0.5878410451976922
+    },
+    "rule": "highest validation selection score among merged SFT and GRPO checkpoints; test not used"
+  },
+  "p3": {
+    "final_model_tag": "final_sft",
+    "base": "Qwen/Qwen3-8B",
+    "adapter": "/kaggle/input/notebooks/saminaislammim/bangla-v395-p1-sft/v395/runs/sft_selected",
+    "selected_refinement": "final_sft_sr0",
+    "validation_selection_scores": {
+      "final_sft_draft": 0.5901606395575969,
+      "final_sft_sr0": 0.5905512645575969,
+      "final_sft_sr1": 0.5905512645575969
+    },
+    "rule": "refinement method frozen on validation before any test refinement"
+  },
+  "p3b": {
+    "final_model_tag": "final_sft_baseref",
+    "base": "Qwen/Qwen3-8B",
+    "adapter": "/kaggle/input/notebooks/saminaislammim/bangla-v395-p1-sft/v395/runs/sft_selected",
+    "selected_refinement": "final_sft_baseref_sr1",
+    "validation_selection_scores": {
+      "final_sft_baseref_draft": 0.5898061416112883,
+      "final_sft_baseref_sr0": 0.5910700890595072,
+      "final_sft_baseref_sr1": 0.595599559212955
+    },
+    "rule": "refinement method frozen on validation before any test refinement"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "saminaislammim/bangla-v395-p2-grpo",
+  "title": "bangla-v395-p2-grpo",
+  "code_file": "v395_p2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "nusratjmim/xslumdata",
+    "saminaislammim/bangla-v395-code"
+  ],
+  "kernel_sources": [
+    "saminaislammim/bangla-v395-p1-sft"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

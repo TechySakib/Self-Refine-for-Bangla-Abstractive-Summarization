@@ -1,0 +1,17 @@
+{
+  "id": "saminaislammim/bangla-v395-p0b-smoke",
+  "title": "bangla-v395-p0b-smoke",
+  "code_file": "v395_smoke.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": ["nusratjmim/xslumdata", "saminaislammim/bangla-v395-code"],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

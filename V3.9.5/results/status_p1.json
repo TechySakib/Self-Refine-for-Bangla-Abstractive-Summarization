@@ -1,0 +1,150 @@
+{
+  "started": "2026-12-18 19:53:08",
+  "steps": [
+    {
+      "name": "pip_vllm",
+      "rc": 0,
+      "minutes": 1.8
+    },
+    {
+      "name": "pip_pinned",
+      "rc": 0,
+      "minutes": 0.3
+    },
+    {
+      "name": "data_prep",
+      "rc": 0,
+      "minutes": 2.4
+    },
+    {
+      "name": "gen_p1_zero_shot",
+      "rc": 0,
+      "minutes": 38.9
+    },
+    {
+      "name": "sft",
+      "rc": 0,
+      "minutes": 135.4
+    },
+    {
+      "name": "gen_p1_sft_val",
+      "rc": 0,
+      "minutes": 39.5
+    },
+    {
+      "name": "score_p1_val",
+      "rc": 0,
+      "minutes": 14.1
+    },
+    {
+      "name": "gen_p1_sft_test",
+      "rc": 0,
+      "minutes": 20.6
+    },
+    {
+      "name": "score_p1_test",
+      "rc": 0,
+      "minutes": 3.5
+    }
+  ],
+  "part": "p1",
+  "config": {
+    "VERSION": "V3.9.5",
+    "SEED": 42,
+    "TRAIN_N": 1200,
+    "VAL_N": 128,
+    "TEST_N": 256,
+    "BASE_MODEL_BNB": "unsloth/Qwen3-8B-bnb-4bit",
+    "BASE_MODEL_FP16": "Qwen/Qwen3-8B",
+    "NLI_MODEL": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "NLI_MODEL_ENGLISH": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+    "NLI_MAX_LENGTH": 512,
+    "NLI_BATCH": 32,
+    "NLI_ENTAIL_THRESHOLD": 0.5,
+    "NLI_CONTRA_THRESHOLD": 0.5,
+    "NLI_WINDOW_SENTENCES": 3,
+    "BERTSCORE_MODEL": "FacebookAI/xlm-roberta-large",
+    "BERTSCORE_LAYERS": 17,
+    "BERTSCORE_LAYERS_V394": 24,
+    "CAG_ARTICLE_TOKENS": 1700,
+    "RAG_TOKENS": 420,
+    "RAG_TOP_K": 4,
+    "MAX_PROMPT_TOKENS": 2400,
+    "MAX_COMPLETION_TOKENS": 320,
+    "MAX_SEQ_LENGTH": 2880,
+    "REFINE_EVIDENCE_TOKENS": 520,
+    "REFINE_MAX_PROMPT_TOKENS": 3500,
+    "LORA_R": 16,
+    "LORA_ALPHA": 32,
+    "LORA_TARGETS": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "SFT_LR": 0.0001,
+    "SFT_EPOCHS": 2.0,
+    "SFT_PER_DEVICE_BATCH": 1,
+    "SFT_GRAD_ACCUM": 8,
+    "SFT_WARMUP_RATIO": 0.03,
+    "SFT_WEIGHT_DECAY": 0.0,
+    "SFT_CHECKPOINT_FRACTIONS": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "GRPO_BETA": 0.04,
+    "GRPO_LR": 5e-06,
+    "GRPO_NUM_GENERATIONS": 4,
+    "GRPO_POOL": 512,
+    "GRPO_PROMPTS": 256,
+    "GRPO_PROMPTS_PER_STEP": 4,
+    "GRPO_TEMPERATURE": 0.9,
+    "GRPO_TOP_P": 0.95,
+    "GRPO_EPSILON": 0.2,
+    "GRPO_CHECKPOINTS": 4,
+    "GRPO_VLLM_GPU_UTIL": 0.55,
+    "GRPO_FAST_INFERENCE": 0,
+    "GRPO_PER_DEVICE": 2,
+    "VLLM_MODEL": "Qwen/Qwen3-8B",
+    "VLLM_TP": 2,
+    "VLLM_GPU_UTIL": 0.85,
+    "VLLM_GPU_UTIL_WITH_NLI": 0.78,
+    "VLLM_MAX_MODEL_LEN": 4096,
+    "VLLM_MAX_NUM_SEQS": 32,
+    "REPETITION_PENALTY": 1.04,
+    "MAX_REFINEMENT_ROUNDS": 2,
+    "REFINE_MICROBATCH": 24,
+    "SUPPORTED_CLAIM_PRESERVE_F1": 0.62,
+    "BOOTSTRAP_REPLICATES": 2000,
+    "PERMUTATION_REPLICATES": 5000,
+    "KAGGLE": true,
+    "WORK": "/kaggle/working/v395",
+    "SCRATCH": "/tmp/v395",
+    "DATA_DIR": "/kaggle/working/v395/data",
+    "RUNS_DIR": "/kaggle/working/v395/runs",
+    "PRED_DIR": "/kaggle/working/v395/predictions",
+    "REPORT_DIR": "/kaggle/working/v395/reports"
+  },
+  "elapsed_h": 4.315,
+  "env": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "vllm": "0.26.0",
+    "unsloth": "2026.12.3",
+    "unsloth-zoo": "2026.12.2",
+    "trl": "1.13.0",
+    "peft": "0.21.2",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0",
+    "bert-score": "0.3.13",
+    "flashinfer-python": "0.6.14",
+    "datasets": "4.8.5",
+    "python": "3.13.16"
+  },
+  "result": "complete"
+}

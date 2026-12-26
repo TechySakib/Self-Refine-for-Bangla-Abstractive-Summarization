@@ -1,0 +1,22 @@
+{
+  "id": "saminaislammim/bangla-v395-p3b-refine",
+  "title": "bangla-v395-p3b-refine",
+  "code_file": "v395_p3b.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "nusratjmim/xslumdata",
+    "saminaislammim/bangla-v395-code"
+  ],
+  "kernel_sources": [
+    "saminaislammim/bangla-v395-p1-sft"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

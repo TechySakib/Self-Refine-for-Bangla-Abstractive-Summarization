@@ -1,0 +1,12 @@
+{
+  "selected_sft_stage": "sft_step0075",
+  "selected_sft_adapter": "/kaggle/working/v395/runs/sft/ckpt_step0075",
+  "validation_selection_scores": {
+    "sft_step0038": 0.5828710133703942,
+    "sft_step0075": 0.5907682895709224,
+    "sft_step0112": 0.5877379795169188,
+    "sft_step0150": 0.5866763968262771
+  },
+  "zero_shot_validation_score": 0.5828807612090039,
+  "rule": "highest validation selection score (V3.9.4 weights with NLI support); test not used"
+}

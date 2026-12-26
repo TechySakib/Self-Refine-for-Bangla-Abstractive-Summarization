@@ -1,0 +1,13 @@
+{
+  "best_grpo_stage": "grpo_step0016",
+  "best_grpo_adapter": "/kaggle/working/v395/runs/grpo_selected",
+  "final_model": "grpo",
+  "validation_selection_scores": {
+    "sft_merged": 0.5870116187247149,
+    "grpo_step0016": 0.5894968288666173,
+    "grpo_step0032": 0.5886764750934568,
+    "grpo_step0048": 0.5876580943687437,
+    "grpo_step0064": 0.5878410451976922
+  },
+  "rule": "highest validation selection score among merged SFT and GRPO checkpoints; test not used"
+}
